@@ -1,0 +1,1 @@
+This is the first version of the Agentic workflow I built to simulate Alpha’s from Alpha template sourced from GitHub research papers welcome brain website et cetera the purpose of this genetic workflow is to efficiently find Alpha improve Alpha and test Alpha
