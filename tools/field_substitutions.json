@@ -1,0 +1,28 @@
+{
+  "_comment": "Maps commonly encountered restricted/external fields to valid non-consultant alternatives. null = no substitute, discard alpha.",
+
+  "adjclose": ["close", "vwap"],
+  "adj_close": ["close", "vwap"],
+  "adjusted_close": ["close", "vwap"],
+  "price": ["close", "vwap"],
+  "avg_volume": ["adv20"],
+  "dollar_volume": ["adv20"],
+  "mktcap": ["cap"],
+  "market_cap": ["cap"],
+  "net_income": ["netincome"],
+  "gross_profit": ["grossprofit"],
+  "total_assets": ["assets"],
+  "total_equity": ["equity"],
+  "total_debt": ["debt"],
+  "free_cash_flow": ["fcf"],
+
+  "analyst_rating": null,
+  "analyst_target": null,
+  "short_interest": null,
+  "short_ratio": null,
+  "news_sentiment": null,
+  "social_sentiment": null,
+  "alt_data": null,
+  "options_iv": null,
+  "13f_holdings": null
+}

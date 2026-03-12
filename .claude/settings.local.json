@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/ryanliu/alpha_agentic_workflow/.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python tools/syntax_checker.py \"rank\\(ts_mean\\(close, 20\\) - ts_mean\\(close, 5\\)\\)\")"
+    ]
+  }
+}

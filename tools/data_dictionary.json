@@ -1,0 +1,35 @@
+{
+  "_comment": "Non-consultant BRAIN fields available in standard access tier. Update as verified against platform.",
+
+  "price_volume": [
+    "open", "close", "high", "low", "volume", "vwap",
+    "returns", "adv20", "adv60", "adv120",
+    "cap", "shares"
+  ],
+
+  "fundamental": [
+    "sales", "assets", "equity", "debt", "ebitda", "fcf",
+    "earnings", "netincome", "revenue", "cogs", "grossprofit",
+    "roa", "roe", "eps", "bps", "dps",
+    "pe", "pb", "ps", "pcf",
+    "dividendyield", "payoutratio"
+  ],
+
+  "technical_derived": [
+    "beta", "rsi14", "atr14"
+  ],
+
+  "restricted_patterns": [
+    "analyst_", "alt_", "news_", "sentiment_", "short_interest",
+    "13f_", "options_", "earnings_surprise_", "guidance_"
+  ],
+
+  "_notes": {
+    "adv20": "20-day average dollar volume",
+    "adv60": "60-day average dollar volume",
+    "cap": "market capitalization",
+    "vwap": "volume-weighted average price",
+    "returns": "daily return (close-to-close)",
+    "restricted_patterns": "Fields matching these prefixes require consultant tier access"
+  }
+}
